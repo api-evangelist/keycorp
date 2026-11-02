@@ -1,0 +1,70 @@
+specification: API Commons Plans
+specificationVersion: '0.1'
+schema: https://raw.githubusercontent.com/api-evangelist/interface-research/main/schema/api-commons.yml#/$defs/Plans
+provider: KeyCorp
+providerId: keycorp
+created: '2026-05-04'
+# Provenance stamped 2026-08-11: this artifact was written by the API Evangelist
+# bulk sweep dated 2026-05-04, not harvested from the provider. See roadmap#35.
+method: generated
+modified: '2026-05-05'
+reconciled: false
+tags:
+  - Banking
+  - Commercial Banking
+  - Financial Services
+  - Payments
+description: KeyCorp (KeyBank) does not publish public API pricing. Their developer portal at developer.key.com
+  exposes APIs to commercial-banking customers; access and any associated fees are negotiated as part
+  of the underlying treasury-services contract. No tier/plan structure is published.
+sources:
+  - https://developer.key.com/
+notes: No public pricing available. KeyBank API access is gated behind a commercial-banking relationship;
+  fees are part of the treasury / cash-management agreement rather than a published API tariff. Reconcile
+  by surveying actual customer agreements when available.
+plans:
+  - id: keycorp-commercial-banking
+    name: Commercial Banking Customer
+    type: enterprise
+    description: API access requires an existing KeyBank commercial-banking relationship. Pricing is contract-negotiated
+      under the treasury / cash-management agreement; not published.
+    entries:
+      - label: Contract-negotiated
+        name: contract
+        type: subscription
+        metric: contract
+        limit: -1
+        timeFrame: month
+        geo: US
+        unit: 1
+        price: contact sales
+        userMultiplied: false
+    elements:
+      - name: KeyBank Account Information API
+      - name: KeyBank ACH Origination API
+      - name: KeyBank Wire Transfer API
+      - name: KeyBank RTP Send Payment API
+      - name: KeyBank Account Validation API
+      - name: KeyBank Previous Day API
+      - name: KeyBank Intraday API
+      - name: KeyBank Check Services API
+      - name: KeyBank Webhooks
+maintainers:
+  - FN: Kin Lane
+    email: kin@apievangelist.com
+x-canonical:
+  generated: '2026-11-01'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - subscription
+  units:
+  - negotiated
+  plans:
+  - name: Commercial Banking Customer
+    access: enterprise
+    model: subscription
+    model_how: derived
+    units:
+    - negotiated
+    periods:
+    - month
