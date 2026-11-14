@@ -14,6 +14,12 @@ artifacts:
   capabilities/keycorp-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   collections/keycorp-account-validation.opencollection.json:
     method: unknown
     evidence: no authorship recorded
@@ -80,8 +86,14 @@ artifacts:
   conventions/keycorp-conventions.yml:
     method: derived
     evidence: declared in the artifact
+  data-license/keycorp-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
   data-model/keycorp-data-model.yml:
     method: derived
+    evidence: declared in the artifact
+  eligibility/keycorp-eligibility.yml:
+    method: harvested
     evidence: declared in the artifact
   errors/keycorp-error-codes.yml:
     method: derived
@@ -101,7 +113,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -165,6 +177,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/keycorp-lifecycle.yml:
@@ -269,6 +284,9 @@ artifacts:
   openapi/keycorp-wire-rtp-v2-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/keycorp-account-information-api-certification-overlay.yaml:
+    method: derived
+    evidence: declared in the artifact
   overlays/keycorp-account-validation-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
@@ -361,4 +379,7 @@ artifacts:
     evidence: no authorship recorded
   sla/keycorp-sla.yml:
     method: generated
+    evidence: declared in the artifact
+  terms/keycorp-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
